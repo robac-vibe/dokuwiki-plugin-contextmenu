@@ -27,3 +27,6 @@ Copy this folder to `lib/plugins/contextmenu/`.
 - The icons are simple line icons drawn for this plugin, as inline SVG in `script.js`.
 - Bundled library: [jquery-ui-contextmenu](https://github.com/mar10/jquery-ui-contextmenu) v1.18.1 (MIT), in `script/`.
   DokuWiki merges it into its normal JS bundle, so it adds no extra request.
+
+## License
+GPL 2 (see `LICENSE`). The bundled jquery-ui-contextmenu library is MIT licensed.
