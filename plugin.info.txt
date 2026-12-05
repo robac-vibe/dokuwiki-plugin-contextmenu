@@ -4,4 +4,4 @@ email  robert@poch.cz
 date   2026-12-05
 name   Context Menu
 desc   Right-click menu in the index tree: create a new page in a namespace, move a page to another namespace (uses the move plugin)
-url    https://www.dokuwiki.org/plugin:contextmenu
+url    https://github.com/robac-vibe/dokuwiki-plugin-contextmenu
