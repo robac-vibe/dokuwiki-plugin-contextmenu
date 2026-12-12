@@ -151,6 +151,58 @@
     font-weight: bold;
 }
 
+/*
+ * Close button: draw our own X instead of the jQuery UI theme sprite, which
+ * some templates (e.g. bootstrap3) do not ship, leaving an empty box.
+ */
+.ui-dialog.pcm-ui-dialog .ui-dialog-titlebar-close {
+    position: absolute;
+    top: 50%;
+    right: 0.6em;
+    width: 1.9em;
+    height: 1.9em;
+    margin: -0.95em 0 0;
+    padding: 0;
+    border: 0;
+    border-radius: 5px;
+    background: transparent;
+    box-shadow: none;
+    color: __text_neu__;
+    text-indent: 0;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.ui-dialog.pcm-ui-dialog .ui-dialog-titlebar-close:hover,
+.ui-dialog.pcm-ui-dialog .ui-dialog-titlebar-close:focus {
+    background: __border__;
+    color: __text__;
+    outline: none;
+}
+
+.ui-dialog.pcm-ui-dialog .ui-dialog-titlebar-close .ui-icon,
+.ui-dialog.pcm-ui-dialog .ui-dialog-titlebar-close .ui-button-icon-space,
+.ui-dialog.pcm-ui-dialog .ui-dialog-titlebar-close .ui-button-text {
+    display: none;
+}
+
+.ui-dialog.pcm-ui-dialog .ui-dialog-titlebar-close::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 1em;
+    height: 1em;
+    margin: -0.5em 0 0 -0.5em;
+    background: currentColor;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M5 5l14 14M19 5L5 19'/%3E%3C/svg%3E") no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M5 5l14 14M19 5L5 19'/%3E%3C/svg%3E") no-repeat;
+    -webkit-mask-position: center;
+    mask-position: center;
+    -webkit-mask-size: contain;
+    mask-size: contain;
+}
+
 .ui-dialog.pcm-ui-dialog .ui-dialog-content {
     padding: 1em 1.1em 0.5em;
     background: __background__;
